@@ -1,12 +1,10 @@
 #!/bin/bash
 
 # Ask for the first filename
-echo "Enter the first filename:"
 read -p "enter filename:" file1
 cat "$file1"
 
 # Ask for the second filename
-echo "Enter the second filename:"
 read -p "enter second filename:" file2
 cat "$file2"
 
