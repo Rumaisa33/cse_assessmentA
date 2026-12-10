@@ -1,0 +1,6 @@
+name: Rumaisa
+university name: lancaster 
+class grouo: gROUP b
+assessment team number: 2
+assessment team members: veronica,samantha
+
