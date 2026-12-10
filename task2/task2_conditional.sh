@@ -2,11 +2,13 @@
 
 # Ask for the first filename
 echo "Enter the first filename:"
-read file1
+read -p "enter filename:" file1
+cat "$file1"
 
 # Ask for the second filename
 echo "Enter the second filename:"
-read file2
+read -p "enter second filename:" file2
+cat "$file2"
 
 # Check whether both files exist
 if [[ -f "$file1" && -f "$file2" ]]; then
